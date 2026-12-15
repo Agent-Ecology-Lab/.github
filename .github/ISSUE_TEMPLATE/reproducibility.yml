@@ -1,0 +1,50 @@
+name: Reproducibility report
+description: Share a reproduction result or a problem reproducing a documented experiment.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports of both successful and unsuccessful reproduction are useful. State the scope of what you ran. Share sanitized configurations and outputs only; do not attach private data or credentials.
+  - type: input
+    id: target
+    attributes:
+      label: Experiment or result being reproduced
+      description: Link the paper section, README instruction, or documented result.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Repository commit or release
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Environment and data
+      description: Include software versions, hardware where relevant, and data identifiers or acquisition steps.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Commands and configuration
+      description: Include seeds, model identifiers, budgets, and relevant configuration. Remove secrets.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Expected and observed results
+      description: Include metric definitions, variation across runs, and any error messages that change the interpretation.
+    validations:
+      required: true
+  - type: textarea
+    id: deviations
+    attributes:
+      label: Deviations or limitations
+      description: Describe skipped stages, data differences, model changes, or resource constraints.
+    validations:
+      required: false

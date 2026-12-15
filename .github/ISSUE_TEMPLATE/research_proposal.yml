@@ -1,0 +1,36 @@
+name: Research or contribution proposal
+description: Suggest a focused research discussion, resource, or contribution.
+title: "[Proposal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public discussion. Summarize only information you are comfortable sharing publicly. A proposal does not establish lab membership, authorship, or a commitment to collaborate.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or proposed contribution
+      description: State the specific research question or improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Connection to this repository
+      description: Explain how it relates to an existing project, method, or documented research direction.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and related work
+      description: Link relevant papers, code, or observations, and distinguish established findings from hypotheses.
+    validations:
+      required: false
+  - type: textarea
+    id: next_step
+    attributes:
+      label: Smallest useful next step
+      description: Suggest a bounded experiment, discussion, or contribution that would clarify the idea.
+    validations:
+      required: true
