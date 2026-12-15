@@ -2,7 +2,7 @@
 
 # Agent Ecology Lab
 
-[English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
+[Website](https://agent-ecology-lab.github.io/) · [中文官网](https://agent-ecology-lab.github.io/zh/) · [English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
 
 **How agents learn, interact, and evolve.**
 

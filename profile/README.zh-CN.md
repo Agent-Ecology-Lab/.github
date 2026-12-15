@@ -2,7 +2,7 @@
 
 # Agent Ecology Lab
 
-[English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
+[中文官网](https://agent-ecology-lab.github.io/zh/) · [Website (EN)](https://agent-ecology-lab.github.io/) · [English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
 
 **理解智能体如何学习、交互与演化。**
 
