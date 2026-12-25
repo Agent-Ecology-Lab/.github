@@ -1,29 +1,25 @@
-![Agent Ecology Lab](../assets/readme-header.png)
+[![Agent Ecology Lab — 当 AI 智能体共享一个世界，会涌现出什么？](../assets/readme-header.png)](https://agent-ecology-lab.github.io/zh/)
 
-# Agent Ecology Lab
+[中文官网](https://agent-ecology-lab.github.io/zh/) · [研究方向](https://agent-ecology-lab.github.io/zh/research/) · [项目](https://agent-ecology-lab.github.io/zh/projects/) · [论文](https://agent-ecology-lab.github.io/zh/publications/) · [成员](https://agent-ecology-lab.github.io/zh/people/) · [联系](https://agent-ecology-lab.github.io/zh/contact/) · [English Site](https://agent-ecology-lab.github.io/) · [English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md)
 
-[中文官网](https://agent-ecology-lab.github.io/zh/) · [Website (EN)](https://agent-ecology-lab.github.io/) · [English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
+**当 AI 智能体共享一个世界，会涌现出什么？**
 
-**理解智能体如何学习、交互与演化。**
+**Agent Ecology Lab（AEL）** 是独立的跨学科研究团队。在资源稀缺、充满不确定性且利益相互冲突的环境中，我们研究 AI 智能体如何做决策、追求目标、彼此互动并适应变化。
 
-Agent Ecology Lab 是一个独立的研究团队，围绕基于大语言模型的智能体（LLM-based Agents）、多智能体系统与模拟经济系统展开研究，关注个体决策、反馈与激励结构如何塑造集体结果。
+## 三个研究层次
 
-## 研究方向
+### [01 · Micro · 单个智能体 —— 学习与自我改进](https://agent-ecology-lab.github.io/zh/research/#learning-self-improvement)
 
-### 01 · 学习与自我改进（Learning & Self-Improvement）
+规划、推理与资源约束下的决策 —— 研究受限预算下的单个智能体如何在多步交互中结合反馈信号与历史轨迹门控改进决策，区分可迁移经验与误导性示范。
 
-我们研究不确定性与有限计算资源条件下的反馈学习、策略修订与长期规划。
+### [02 · Meso · 智能体与委托关系 —— 多智能体系统](https://agent-ecology-lab.github.io/zh/research/#multi-agent-systems)
 
-### 02 · 多智能体系统（Multi-Agent Systems）
+忠诚度、谈判与对手建模 —— 关注智能体之间及其与委托人的关系，通过受控对照与离线回放审计多轮博弈中的委托代理忠诚度、让步节奏与对手建模。
 
-我们研究交互式大语言模型智能体之间的合作、竞争、通信与相互适应。
+### [03 · Macro · 集体经济系统 —— 智能体经济](https://agent-ecology-lab.github.io/zh/research/#agent-economies)
 
-### 03 · 智能体经济（Agent Economies）
-
-我们通过经济与金融模拟环境研究激励机制、智能体评估、委托代理忠诚度（agent loyalty）以及多主体集体结果。
+市场、竞争、福利与制度 —— 研究智能体共同构成的经济系统，在经济博弈、多级供应链与金融工作流中评估剩余分配、市场福利、风险传导与证据可追溯性。
 
 ## 开放研究
 
-本 GitHub 组织承载实验室官网、可复用的研究项目模板，以及逐步完成核验并公开的研究代码、评估工具与配套材料。我们希望每次发布都能清楚交代研究问题、实验流程与适用限制。
-
-欢迎浏览本组织中的公开仓库。对于具体项目的问题或复现反馈，请使用对应仓库的 Issue Tracker。
+欢迎访问 **[agent-ecology-lab.github.io/zh](https://agent-ecology-lab.github.io/zh/)**（[English](https://agent-ecology-lab.github.io/)）浏览在研实证项目、学术论文，或通过联系页的 **Contact Agent Assistant** 发起学术交流与研究合作。针对本组织已公开仓库的技术问题或复现报告，请提交至对应仓库的 Issue Tracker。

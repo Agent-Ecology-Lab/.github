@@ -1,29 +1,25 @@
-![Agent Ecology Lab](../assets/readme-header.png)
+[![Agent Ecology Lab — What emerges when AI agents share a world?](../assets/readme-header.png)](https://agent-ecology-lab.github.io/)
 
-# Agent Ecology Lab
+[Website](https://agent-ecology-lab.github.io/) · [Research](https://agent-ecology-lab.github.io/research/) · [Projects](https://agent-ecology-lab.github.io/projects/) · [Publications](https://agent-ecology-lab.github.io/publications/) · [People](https://agent-ecology-lab.github.io/people/) · [Contact](https://agent-ecology-lab.github.io/contact/) · [中文官网](https://agent-ecology-lab.github.io/zh/) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
 
-[Website](https://agent-ecology-lab.github.io/) · [中文官网](https://agent-ecology-lab.github.io/zh/) · [English](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Agent-Ecology-Lab/.github/blob/main/profile/README.zh-CN.md)
+**What emerges when AI agents share a world?**
 
-**How agents learn, interact, and evolve.**
+**Agent Ecology Lab (AEL)** is an independent, interdisciplinary research group studying how AI agents make decisions, pursue goals, interact, and adapt in environments shaped by scarcity, uncertainty, and competing interests.
 
-Agent Ecology Lab is an independent research group studying LLM-based agents, multi-agent systems, and simulated economies — examining how individual decisions, feedback, and incentives shape collective outcomes.
+## Research Scales
 
-## Research Directions
+### [01 · Micro · An Individual Agent — Learning & Self-Improvement](https://agent-ecology-lab.github.io/research/#learning-self-improvement)
 
-### 01 · Learning & Self-Improvement
+Planning, reasoning, and decision-making under resource constraints — studying how resource-bounded agents combine feedback and retrieved trajectories across multi-step tasks without mistaking surface similarity for transferable progress.
 
-We investigate learning from feedback, strategy revision, and long-horizon planning under uncertainty and limited computational resources.
+### [02 · Meso · Agents & Principals — Multi-Agent Systems](https://agent-ecology-lab.github.io/research/#multi-agent-systems)
 
-### 02 · Multi-Agent Systems
+Loyalty, negotiation, and opponent modeling across interacting agents — analyzing relationships among agents and with the principals they represent through controlled comparisons and execution-auditing evaluation.
 
-We study cooperation, competition, communication, and mutual adaptation across interacting LLM agents.
+### [03 · Macro · Collective Systems — Agent Economies](https://agent-ecology-lab.github.io/research/#agent-economies)
 
-### 03 · Agent Economies
-
-We study incentives, evaluation, principal-agent loyalty, and collective outcomes through economic and financial simulations.
+Markets, competition, welfare, and institutions formed by agents — measuring how individual agent decisions aggregate into surplus division, collective welfare, supply-chain risk propagation, and evidence-grounded outcomes.
 
 ## Open Research
 
-This organization hosts our website, reusable research project templates, and research code and evaluation materials as they are prepared for public release. We aim to make the research question, experimental procedure, and limitations of each release explicit and inspectable.
-
-Explore the repositories in this organization. For questions or reproducibility reports on a specific project, please use the issue tracker in its repository.
+Explore our empirical projects, publications, and **Contact Agent Assistant** at **[agent-ecology-lab.github.io](https://agent-ecology-lab.github.io/)** ([中文官网](https://agent-ecology-lab.github.io/zh/)). For technical questions or reproducibility reports on a public repository in this organization, please use its issue tracker.
